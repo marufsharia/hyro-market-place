@@ -1,0 +1,50 @@
+[
+  {
+    "id": "hyro-blog-pro",
+    "logo": "/logos/blog.png",
+    "name": "Hyro Blog Pro",
+    "shortDescription": "Advanced blog management system for Hyro.",
+    "version": "2.4.1",
+    "status": "update_available",
+    "author": {
+      "name": "Maruf Sharia",
+      "website": "https://example.com"
+    },
+    "installCreatedDate": "2024-01-10",
+    "lastUpdated": "2025-01-02",
+    "compatibility": "Hyro 2.x",
+    "requiredPhp": "8.1+",
+    "requiredLaravel": "10+",
+    "license": "MIT",
+    "downloads": 12450,
+    "rating": 4.6,
+    "reviewComment": "Excellent plugin with clean architecture.",
+    "category": "Content",
+    "price": 0,
+    "featured": true
+  },
+  {
+    "id": "hyro-shop-enhanced",
+    "logo": "/logos/shop.png",
+    "name": "Hyro Shop Enhanced",
+    "shortDescription": "Robust storefront and checkout integration.",
+    "version": "1.9.0",
+    "status": "stable",
+    "author": {
+      "name": "Hyro Labs",
+      "website": "https://hyro.example"
+    },
+    "installCreatedDate": "2023-07-21",
+    "lastUpdated": "2025-11-12",
+    "compatibility": "Hyro 2.x",
+    "requiredPhp": "7.4+",
+    "requiredLaravel": "9+",
+    "license": "GPL-3.0",
+    "downloads": 9876,
+    "rating": 4.2,
+    "reviewComment": "Solid e-commerce plugin with good docs.",
+    "category": "E-commerce",
+    "price": 19,
+    "featured": false
+  }
+]
